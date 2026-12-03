@@ -1,0 +1,18 @@
+# Чувствительные данные
+.env
+
+# Временные файлы Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Виртуальные окружения
+venv/
+.venv/
+env/
+
+# Системные и IDE-файлы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
